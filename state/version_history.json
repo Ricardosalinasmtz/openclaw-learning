@@ -6,6 +6,16 @@
       "detectedAt": "2026-09-10T21:32:00+02:00",
       "changes": "Initial tracking",
       "prioritizedTopics": []
+    },
+    {
+      "version": "2026.10.9",
+      "hash": "8b18b55",
+      "detectedAt": "2026-11-02T16:24:42+01:00",
+      "changes": "Maintenance release (security + recovery focus). Highlights: tools.fs.workspaceOnly now applied to Gateway-built tools (delegate changes still require approval, media tools stay in workspace); safe update rollbacks (git-source rollbacks preserve operator edits, npm rollbacks retry transient Windows denials); live credentials kept out of MCP CLI inspection; SQLite tokenizer-change recovery for agent databases/FTS indexes; full-disk recovery without restart. REMOVED DOCS affecting curriculum: automation/tasks.md (phase_2 item 12 'Background tasks & run history'; sibling automation/cron-jobs/managing-jobs.md remains) and automation/taskflow.md (phase_3 item 11 'Task Flow'; tools/lobster.md remains). The shared Tasks ledger, TaskFlow orchestration API, and TaskFlow Webhooks plugin were removed; automation/index.md documents the removal and Lobster as the remaining local-pipeline option. The queued 'Task Flow' entry's source was corrected from 'automation/taskflow.md, tools/lobster.md' to 'tools/lobster.md, automation/index.md'.",
+      "prioritizedTopics": [
+        "Tools.fs.workspaceOnly & Gateway tool scoping",
+        "Safe update rollback & recovery"
+      ]
     }
   ]
 }

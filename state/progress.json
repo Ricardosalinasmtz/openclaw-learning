@@ -1,8 +1,8 @@
 {
   "currentVersion": {
-    "version": "2026.9.3",
-    "hash": "1391f7c",
-    "checkedAt": "2026-10-26T09:34:50+01:00"
+    "version": "2026.10.9",
+    "hash": "8b18b55",
+    "checkedAt": "2026-11-02T16:24:42+01:00"
   },
   "currentPhase": "phase_3_advanced",
   "phases": {
@@ -156,6 +156,31 @@
           "topic": "Skills System \u2014 Tool Instruction Files",
           "completedDate": "2026-09-22",
           "lessonFile": "2026-09-22_skills-system-tool-instruction-files.md"
+        },
+        {
+          "topic": "Multi-agent Routing & Bindings",
+          "completedDate": "2026-10-26",
+          "lessonFile": "2026-10-26_multi-agent-routing-bindings.md"
+        },
+        {
+          "topic": "Session Tools & Sub-agent Yield Handoff",
+          "completedDate": "2026-10-27",
+          "lessonFile": "2026-10-27_session-tools-sub-agent-yield-handoff.md"
+        },
+        {
+          "topic": "Channels Overview & Routing",
+          "completedDate": "2026-10-28",
+          "lessonFile": "2026-10-28_channels-overview-routing.md"
+        },
+        {
+          "topic": "Control UI & Dashboards",
+          "completedDate": "2026-10-29",
+          "lessonFile": "2026-10-29_control-ui-dashboards.md"
+        },
+        {
+          "topic": "Plugins: Install & Manage",
+          "completedDate": "2026-10-30",
+          "lessonFile": "2026-10-30_plugins-install-manage.md"
         }
       ]
     },
@@ -166,46 +191,6 @@
     }
   },
   "queue": [
-    {
-      "topic": "Multi-agent Routing & Bindings",
-      "source": "concepts/multi-agent.md, concepts/agent-bindings.md",
-      "difficulty": "intermediate",
-      "section": "phase_3_advanced",
-      "priority": 2,
-      "addedAt": "2026-10-19T09:30:00+02:00"
-    },
-    {
-      "topic": "Session Tools & Sub-agent Yield Handoff",
-      "source": "concepts/session-tool.md, concepts/subagent-yield-handoff.md",
-      "difficulty": "intermediate",
-      "section": "phase_3_advanced",
-      "priority": 2,
-      "addedAt": "2026-10-19T09:30:00+02:00"
-    },
-    {
-      "topic": "Channels Overview & Routing",
-      "source": "channels/index.md, channels/channel-routing.md, channels/telegram.md",
-      "difficulty": "intermediate",
-      "section": "phase_3_advanced",
-      "priority": 2,
-      "addedAt": "2026-10-19T09:30:00+02:00"
-    },
-    {
-      "topic": "Control UI & Dashboards",
-      "source": "web/control-ui.md, web/dashboards.md, concepts/session-attachment.md",
-      "difficulty": "intermediate",
-      "section": "phase_3_advanced",
-      "priority": 2,
-      "addedAt": "2026-10-26"
-    },
-    {
-      "topic": "Plugins: Install & Manage",
-      "source": "tools/plugin.md, plugins/architecture.md",
-      "difficulty": "intermediate",
-      "section": "phase_3_advanced",
-      "priority": 2,
-      "addedAt": "2026-10-26"
-    },
     {
       "topic": "MCP Servers",
       "source": "tools/mcp.md",
@@ -232,7 +217,7 @@
     },
     {
       "topic": "Task Flow",
-      "source": "automation/taskflow.md, tools/lobster.md",
+      "source": "tools/lobster.md, automation/index.md",
       "difficulty": "intermediate",
       "section": "phase_3_advanced",
       "priority": 2,
@@ -245,18 +230,42 @@
       "section": "phase_3_advanced",
       "priority": 2,
       "addedAt": "2026-10-26"
+    },
+    {
+      "topic": "Tools.fs.workspaceOnly & Gateway tool scoping",
+      "source": "gateway/security/tool-permissions.md, gateway/security/hardened-baseline.md",
+      "difficulty": "intermediate",
+      "section": "phase_2_gateway",
+      "priority": 1,
+      "addedAt": "2026-11-02"
+    },
+    {
+      "topic": "Safe update rollback & recovery",
+      "source": "install/updating/rollback-and-recovery.md, cli/update/repair-and-recovery.md",
+      "difficulty": "intermediate",
+      "section": "phase_2_gateway",
+      "priority": 1,
+      "addedAt": "2026-11-02"
+    },
+    {
+      "topic": "Nodes & media understanding",
+      "source": "nodes/index.md, nodes/media-understanding.md, tools/media-overview.md",
+      "difficulty": "intermediate",
+      "section": "phase_3_advanced",
+      "priority": 1,
+      "addedAt": "2026-11-02"
     }
   ],
   "skippedTopics": [],
   "stats": {
-    "totalLessonsDelivered": 27,
-    "currentStreak": 18,
-    "lastLessonDate": "2026-10-23"
+    "totalLessonsDelivered": 32,
+    "currentStreak": 23,
+    "lastLessonDate": "2026-10-30"
   },
   "settings": {
     "researchJobId": "a4d548e1-9dda-4917-9be0-2f7fae348584",
     "deliveryJobId": "59423975-1f51-4c31-b0b7-1b5e5b12c03a"
   },
   "createdAt": "2026-09-10T21:32:00+02:00",
-  "lastUpdated": "2026-10-23"
+  "lastUpdated": "2026-10-30"
 }
