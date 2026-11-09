@@ -2,7 +2,7 @@
   "currentVersion": {
     "version": "2026.10.9",
     "hash": "8b18b55",
-    "checkedAt": "2026-11-02T16:24:42+01:00"
+    "checkedAt": "2026-11-09T09:36:18+01:00"
   },
   "currentPhase": "phase_3_advanced",
   "phases": {
@@ -87,7 +87,7 @@
           "lessonFile": "2026-09-17_automations-scheduling-overview.md"
         },
         {
-          "topic": "Secrets Tool \u2014 Credential Management",
+          "topic": "Secrets Tool — Credential Management",
           "completedDate": "2026-09-21",
           "lessonFile": "2026-09-21_secrets-tool-credential-management.md"
         },
@@ -140,6 +140,16 @@
           "topic": "Background Tasks & Run History",
           "completedDate": "2026-10-23",
           "lessonFile": "2026-10-23_background-tasks-run-history.md"
+        },
+        {
+          "topic": "Tools.fs.workspaceOnly & Gateway tool scoping",
+          "completedDate": "2026-11-02",
+          "lessonFile": "2026-11-02_tools-fs-workspaceonly-gateway-tool-scoping.md"
+        },
+        {
+          "topic": "Safe update rollback & recovery",
+          "completedDate": "2026-11-03",
+          "lessonFile": "2026-11-03_safe-update-rollback-recovery.md"
         }
       ]
     },
@@ -153,7 +163,7 @@
           "lessonFile": "2026-09-18_sub-agents-delegation.md"
         },
         {
-          "topic": "Skills System \u2014 Tool Instruction Files",
+          "topic": "Skills System — Tool Instruction Files",
           "completedDate": "2026-09-22",
           "lessonFile": "2026-09-22_skills-system-tool-instruction-files.md"
         },
@@ -181,6 +191,21 @@
           "topic": "Plugins: Install & Manage",
           "completedDate": "2026-10-30",
           "lessonFile": "2026-10-30_plugins-install-manage.md"
+        },
+        {
+          "topic": "Nodes & media understanding",
+          "completedDate": "2026-11-04",
+          "lessonFile": "2026-11-04_nodes-media-understanding.md"
+        },
+        {
+          "topic": "MCP Servers",
+          "completedDate": "2026-11-05",
+          "lessonFile": "2026-11-05_mcp-servers.md"
+        },
+        {
+          "topic": "Skill Workshop & Self-learning",
+          "completedDate": "2026-11-06",
+          "lessonFile": "2026-11-06_skill-workshop-self-learning.md"
         }
       ]
     },
@@ -191,22 +216,6 @@
     }
   },
   "queue": [
-    {
-      "topic": "MCP Servers",
-      "source": "tools/mcp.md",
-      "difficulty": "intermediate",
-      "section": "phase_3_advanced",
-      "priority": 2,
-      "addedAt": "2026-10-26"
-    },
-    {
-      "topic": "Skill Workshop & Self-learning",
-      "source": "tools/skill-workshop.md, tools/self-learning.md",
-      "difficulty": "intermediate",
-      "section": "phase_3_advanced",
-      "priority": 2,
-      "addedAt": "2026-10-26"
-    },
     {
       "topic": "Hooks & Standing Orders",
       "source": "automation/hooks.md, automation/standing-orders.md, concepts/standing-intents.md",
@@ -232,40 +241,72 @@
       "addedAt": "2026-10-26"
     },
     {
-      "topic": "Tools.fs.workspaceOnly & Gateway tool scoping",
-      "source": "gateway/security/tool-permissions.md, gateway/security/hardened-baseline.md",
-      "difficulty": "intermediate",
-      "section": "phase_2_gateway",
-      "priority": 1,
-      "addedAt": "2026-11-02"
+      "topic": "Gateway WebSocket protocol & TypeBox",
+      "source": "gateway/protocol.md, concepts/typebox.md",
+      "difficulty": "advanced",
+      "section": "phase_4_deep",
+      "priority": 2,
+      "addedAt": "2026-11-09"
     },
     {
-      "topic": "Safe update rollback & recovery",
-      "source": "install/updating/rollback-and-recovery.md, cli/update/repair-and-recovery.md",
-      "difficulty": "intermediate",
-      "section": "phase_2_gateway",
-      "priority": 1,
-      "addedAt": "2026-11-02"
+      "topic": "Memory architecture: tiers, dreaming, provenance",
+      "source": "concepts/memory-architecture.md, concepts/dreaming.md, concepts/memory-provenance.md, concepts/active-memory.md",
+      "difficulty": "advanced",
+      "section": "phase_4_deep",
+      "priority": 2,
+      "addedAt": "2026-11-09"
     },
     {
-      "topic": "Nodes & media understanding",
-      "source": "nodes/index.md, nodes/media-understanding.md, tools/media-overview.md",
+      "topic": "Context engine",
+      "source": "concepts/context-engine.md",
+      "difficulty": "advanced",
+      "section": "phase_4_deep",
+      "priority": 2,
+      "addedAt": "2026-11-09"
+    },
+    {
+      "topic": "Message queue & run steering",
+      "source": "concepts/queue.md, concepts/queue-steering.md, tools/steer.md",
+      "difficulty": "advanced",
+      "section": "phase_4_deep",
+      "priority": 2,
+      "addedAt": "2026-11-09"
+    },
+    {
+      "topic": "Prompt caching & token use",
+      "source": "reference/prompt-caching.md, reference/token-use.md, concepts/usage-tracking.md",
       "difficulty": "intermediate",
-      "section": "phase_3_advanced",
-      "priority": 1,
-      "addedAt": "2026-11-02"
+      "section": "phase_4_deep",
+      "priority": 2,
+      "addedAt": "2026-11-09"
+    },
+    {
+      "topic": "Observability: audit, logging, OpenTelemetry",
+      "source": "gateway/audit.md, gateway/logging.md, gateway/opentelemetry.md",
+      "difficulty": "advanced",
+      "section": "phase_4_deep",
+      "priority": 2,
+      "addedAt": "2026-11-09"
+    },
+    {
+      "topic": "Security: threat model & incident response",
+      "source": "security/THREAT-MODEL-ATLAS.md, security/incident-response.md, gateway/operator-scopes.md",
+      "difficulty": "advanced",
+      "section": "phase_4_deep",
+      "priority": 2,
+      "addedAt": "2026-11-09"
     }
   ],
   "skippedTopics": [],
   "stats": {
-    "totalLessonsDelivered": 32,
-    "currentStreak": 23,
-    "lastLessonDate": "2026-10-30"
+    "totalLessonsDelivered": 37,
+    "currentStreak": 28,
+    "lastLessonDate": "2026-11-06"
   },
   "settings": {
     "researchJobId": "a4d548e1-9dda-4917-9be0-2f7fae348584",
     "deliveryJobId": "59423975-1f51-4c31-b0b7-1b5e5b12c03a"
   },
   "createdAt": "2026-09-10T21:32:00+02:00",
-  "lastUpdated": "2026-10-30"
+  "lastUpdated": "2026-11-09"
 }
