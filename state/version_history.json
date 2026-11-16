@@ -16,6 +16,17 @@
         "Tools.fs.workspaceOnly & Gateway tool scoping",
         "Safe update rollback & recovery"
       ]
+    },
+    {
+      "version": "2026.11.3",
+      "hash": "847611d",
+      "detectedAt": "2026-11-16T09:38:02+01:00",
+      "changes": "Security-hardening + reliability release, no new config options. Highlights: credential isolation and redaction across the board (reused/cached plugin results scoped to connection credentials, Firecrawl/Exa/embedding credentials kept with their endpoints, inline env credentials redacted from config reads, managed Signal daemons and bundled language servers no longer inherit unrelated Gateway secrets); private subagent completions kept out of streamed chat replies; reliable child-task handoffs after cancelling a child; visible tool failures (unanswered tool failures no longer end a user-addressed turn as success); bounded authentication (stalled provider auth stopped at run deadline, cancellation propagated); sandboxed image access kept inside allowed folders even in Full Access mode; workspace-transfer certificate verification before sending credentials (preserves saved node certificate pins); faster Gateway startup and no abort-command stalls on long punctuation; safer update recovery (package-presence check timeout now recovers, requires fresh valid directory identity, retains rollback); cron queued-storage failures no longer exit the Gateway. Docs: 27 NEW files, 791 modified, 0 removed. Curriculum impact: NO curriculum source doc moved or disappeared — all 50 curriculum paths still exist (verified individually). New/changed docs relevant to queued topics: gateway/cloud-workers.md + gateway/cloud-sessions.md substantially revised (new subpages incl. environment-file.md), gateway/remote.md + gateway/tailscale.md revised (certificate-pinning + verified workspace transfers), tools/code-mode.md + tools/swarm.md revised. Other notable new docs (outside curriculum): automation/mcp-events.md + plugins/mcp-relay.md (signed-webhook MCP events trigger existing Automations; opt-in relay connects ChatGPT/Claude to the Gateway), install/standalone.md (Bun standalone executable), providers/neon.md + providers/particle.md + providers/poolside.md, reference/database-engines.md (experimental PostgreSQL storage), plugins/sdk-gateway-ingress.md, architecture/writer-admission-authority.md.",
+      "prioritizedTopics": [
+        "Cloud workers & sessions",
+        "Remote access & multiple gateways",
+        "Code Mode & swarm"
+      ]
     }
   ]
 }

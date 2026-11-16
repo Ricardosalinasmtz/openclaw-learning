@@ -1,10 +1,10 @@
 {
   "currentVersion": {
-    "version": "2026.10.9",
-    "hash": "8b18b55",
-    "checkedAt": "2026-11-09T09:36:18+01:00"
+    "version": "2026.11.3",
+    "hash": "847611d",
+    "checkedAt": "2026-11-16T09:38:02+01:00"
   },
-  "currentPhase": "phase_3_advanced",
+  "currentPhase": "phase_4_deep",
   "phases": {
     "phase_1_core": {
       "name": "Core Concepts",
@@ -87,7 +87,7 @@
           "lessonFile": "2026-09-17_automations-scheduling-overview.md"
         },
         {
-          "topic": "Secrets Tool — Credential Management",
+          "topic": "Secrets Tool \u2014 Credential Management",
           "completedDate": "2026-09-21",
           "lessonFile": "2026-09-21_secrets-tool-credential-management.md"
         },
@@ -155,7 +155,7 @@
     },
     "phase_3_advanced": {
       "name": "Multi-agent, Channels & Extensibility",
-      "status": "in_progress",
+      "status": "completed",
       "completedTopics": [
         {
           "topic": "Sub-agents & Delegation",
@@ -163,7 +163,7 @@
           "lessonFile": "2026-09-18_sub-agents-delegation.md"
         },
         {
-          "topic": "Skills System — Tool Instruction Files",
+          "topic": "Skills System \u2014 Tool Instruction Files",
           "completedDate": "2026-09-22",
           "lessonFile": "2026-09-22_skills-system-tool-instruction-files.md"
         },
@@ -206,56 +206,42 @@
           "topic": "Skill Workshop & Self-learning",
           "completedDate": "2026-11-06",
           "lessonFile": "2026-11-06_skill-workshop-self-learning.md"
+        },
+        {
+          "topic": "Hooks & Standing Orders",
+          "completedDate": "2026-11-09",
+          "lessonFile": "2026-11-09_hooks-standing-orders.md"
+        },
+        {
+          "topic": "Task Flow",
+          "completedDate": "2026-11-10",
+          "lessonFile": "2026-11-10_task-flow.md"
+        },
+        {
+          "topic": "Browser Control",
+          "completedDate": "2026-11-11",
+          "lessonFile": "2026-11-11_browser-control.md"
         }
       ]
     },
     "phase_4_deep": {
       "name": "Deep Dives",
-      "status": "locked",
-      "completedTopics": []
+      "status": "in_progress",
+      "completedTopics": [
+        {
+          "topic": "Gateway WebSocket protocol & TypeBox",
+          "completedDate": "2026-11-12",
+          "lessonFile": "2026-11-12_gateway-websocket-protocol-typebox.md"
+        },
+        {
+          "topic": "Memory architecture: tiers, dreaming, provenance",
+          "completedDate": "2026-11-13",
+          "lessonFile": "2026-11-13_memory-architecture-tiers-dreaming-provenance.md"
+        }
+      ]
     }
   },
   "queue": [
-    {
-      "topic": "Hooks & Standing Orders",
-      "source": "automation/hooks.md, automation/standing-orders.md, concepts/standing-intents.md",
-      "difficulty": "advanced",
-      "section": "phase_3_advanced",
-      "priority": 2,
-      "addedAt": "2026-10-26"
-    },
-    {
-      "topic": "Task Flow",
-      "source": "tools/lobster.md, automation/index.md",
-      "difficulty": "intermediate",
-      "section": "phase_3_advanced",
-      "priority": 2,
-      "addedAt": "2026-10-26"
-    },
-    {
-      "topic": "Browser Control",
-      "source": "tools/browser.md",
-      "difficulty": "intermediate",
-      "section": "phase_3_advanced",
-      "priority": 2,
-      "addedAt": "2026-10-26"
-    },
-    {
-      "topic": "Gateway WebSocket protocol & TypeBox",
-      "source": "gateway/protocol.md, concepts/typebox.md",
-      "difficulty": "advanced",
-      "section": "phase_4_deep",
-      "priority": 2,
-      "addedAt": "2026-11-09"
-    },
-    {
-      "topic": "Memory architecture: tiers, dreaming, provenance",
-      "source": "concepts/memory-architecture.md, concepts/dreaming.md, concepts/memory-provenance.md, concepts/active-memory.md",
-      "difficulty": "advanced",
-      "section": "phase_4_deep",
-      "priority": 2,
-      "addedAt": "2026-11-09"
-    },
     {
       "topic": "Context engine",
       "source": "concepts/context-engine.md",
@@ -295,18 +281,42 @@
       "section": "phase_4_deep",
       "priority": 2,
       "addedAt": "2026-11-09"
+    },
+    {
+      "topic": "Cloud workers & sessions",
+      "source": "gateway/cloud-workers.md, gateway/cloud-sessions.md, gateway/cloud-workers/environment-file.md",
+      "difficulty": "advanced",
+      "section": "phase_4_deep",
+      "priority": 1,
+      "addedAt": "2026-11-16"
+    },
+    {
+      "topic": "Remote access & multiple gateways",
+      "source": "gateway/remote.md, gateway/tailscale.md, gateway/multiple-gateways.md",
+      "difficulty": "intermediate",
+      "section": "phase_4_deep",
+      "priority": 1,
+      "addedAt": "2026-11-16"
+    },
+    {
+      "topic": "Code Mode & swarm",
+      "source": "tools/code-mode.md, tools/swarm.md",
+      "difficulty": "advanced",
+      "section": "phase_4_deep",
+      "priority": 2,
+      "addedAt": "2026-11-16"
     }
   ],
   "skippedTopics": [],
   "stats": {
-    "totalLessonsDelivered": 37,
-    "currentStreak": 28,
-    "lastLessonDate": "2026-11-06"
+    "totalLessonsDelivered": 42,
+    "currentStreak": 33,
+    "lastLessonDate": "2026-11-13"
   },
   "settings": {
     "researchJobId": "a4d548e1-9dda-4917-9be0-2f7fae348584",
     "deliveryJobId": "59423975-1f51-4c31-b0b7-1b5e5b12c03a"
   },
   "createdAt": "2026-09-10T21:32:00+02:00",
-  "lastUpdated": "2026-11-09"
+  "lastUpdated": "2026-11-13"
 }
